@@ -13,7 +13,7 @@
   "repository": "https://github.com/Smile-Mask-Technology/uploadthefile-claude-plugins",
   "license": "MIT",
   "keywords": ["website", "hosting", "publish", "html", "share", "upload"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://uploadthefile.com/publish-from-claude-or-chatgpt",
   "supportUrl": "https://uploadthefile.com/help",
   "privacyPolicyUrl": "https://uploadthefile.com/privacy",
