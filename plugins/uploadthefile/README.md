@@ -37,10 +37,6 @@ The first time you use it, Claude asks you to sign in to UploadTheFile (or creat
 
 What you can publish (file sizes, number of sites, how long they stay online) follows your UploadTheFile plan. See [pricing](https://uploadthefile.com/pricing).
 
-## No account?
-
-The separate **UploadTheFile Preview** plugin publishes a temporary 20-minute preview with no sign-in, which you can then keep in an account.
-
 ## Support
 
 [uploadthefile.com/help](https://uploadthefile.com/help) or contact@uploadthefile.com.

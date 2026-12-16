@@ -6,18 +6,13 @@
     "url": "https://uploadthefile.com"
   },
   "metadata": {
-    "description": "UploadTheFile plugins for Claude: publish websites from Claude and get a shareable link."
+    "description": "UploadTheFile plugin for Claude: publish websites from Claude and get a shareable link."
   },
   "plugins": [
     {
       "name": "uploadthefile",
       "source": "./plugins/uploadthefile",
       "description": "Publish websites from Claude to your UploadTheFile account, then list, check and take them down."
-    },
-    {
-      "name": "uploadthefile-preview",
-      "source": "./plugins/uploadthefile-preview",
-      "description": "Publish a website from Claude as a temporary 20-minute preview link, with no account."
     }
   ]
 }
