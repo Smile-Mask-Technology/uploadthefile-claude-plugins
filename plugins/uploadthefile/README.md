@@ -19,7 +19,7 @@ The plugin connects Claude to one remote MCP server, `https://upload.tf/api/mcp`
 In Claude Code:
 
 ```bash
-/plugin install uploadthefile --marketplace lha-s/uploadthefile-claude-plugins
+/plugin install uploadthefile --marketplace Smile-Mask-Technology/uploadthefile-claude-plugins
 ```
 
 ## Signing in

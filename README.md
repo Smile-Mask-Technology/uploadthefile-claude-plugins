@@ -12,8 +12,8 @@ Each plugin only declares one remote MCP server run by UploadTheFile. Neither ru
 ## Install in Claude Code
 
 ```bash
-/plugin install uploadthefile --marketplace lha-s/uploadthefile-claude-plugins
-/plugin install uploadthefile-preview --marketplace lha-s/uploadthefile-claude-plugins
+/plugin install uploadthefile --marketplace Smile-Mask-Technology/uploadthefile-claude-plugins
+/plugin install uploadthefile-preview --marketplace Smile-Mask-Technology/uploadthefile-claude-plugins
 ```
 
 ## Policies and support

@@ -17,7 +17,7 @@ Before publishing, Claude must ask you to confirm that you are 18 or older and a
 In Claude Code:
 
 ```bash
-/plugin install uploadthefile-preview --marketplace lha-s/uploadthefile-claude-plugins
+/plugin install uploadthefile-preview --marketplace Smile-Mask-Technology/uploadthefile-claude-plugins
 ```
 
 ## Why previews last 20 minutes

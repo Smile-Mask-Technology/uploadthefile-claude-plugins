@@ -10,7 +10,7 @@
     "url": "https://uploadthefile.com"
   },
   "homepage": "https://uploadthefile.com/publish-from-claude-or-chatgpt",
-  "repository": "https://github.com/lha-s/uploadthefile-claude-plugins",
+  "repository": "https://github.com/Smile-Mask-Technology/uploadthefile-claude-plugins",
   "license": "MIT",
   "keywords": ["website", "hosting", "publish", "html", "share", "upload"],
   "icon": "./logo.png",
