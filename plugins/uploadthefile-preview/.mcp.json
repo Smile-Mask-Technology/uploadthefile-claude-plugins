@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uploadthefile-preview": {
+      "type": "http",
+      "url": "https://preview.uploadthefile.com/api/mcp"
+    }
+  }
+}

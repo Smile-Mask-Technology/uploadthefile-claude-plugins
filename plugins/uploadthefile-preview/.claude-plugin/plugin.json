@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "uploadthefile-preview",
+  "displayName": "UploadTheFile Preview",
+  "version": "1.0.0",
+  "description": "Publish a website from Claude as a temporary 20-minute preview link, with no account. Keep it by opening its private claim link and signing in to UploadTheFile.",
+  "author": {
+    "name": "Smile Mask Technology",
+    "email": "contact@uploadthefile.com",
+    "url": "https://uploadthefile.com"
+  },
+  "homepage": "https://uploadthefile.com/publish-from-claude-or-chatgpt",
+  "repository": "https://github.com/lha-s/uploadthefile-claude-plugins",
+  "license": "MIT",
+  "keywords": ["website", "preview", "hosting", "publish", "html", "share"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://uploadthefile.com/publish-from-claude-or-chatgpt",
+  "supportUrl": "https://uploadthefile.com/help",
+  "privacyPolicyUrl": "https://uploadthefile.com/privacy",
+  "termsOfServiceUrl": "https://uploadthefile.com/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uploadthefile": {
+      "type": "http",
+      "url": "https://upload.tf/api/mcp"
+    }
+  }
+}
