@@ -4,7 +4,7 @@ Publish the websites Claude makes for you to your own [UploadTheFile](https://up
 
 ## What it does
 
-The plugin connects Claude to one remote MCP server, `https://upload.tf/api/mcp`, run by Smile Mask Technology, the company behind UploadTheFile. The server gives Claude five tools:
+The plugin connects Claude to one remote MCP server, `https://uploadthefile.com/api/mcp`, run by Smile Mask Technology, the company behind UploadTheFile. The server gives Claude five tools:
 
 | Tool | What it does |
 | --- | --- |
@@ -13,6 +13,13 @@ The plugin connects Claude to one remote MCP server, `https://upload.tf/api/mcp`
 | `list_websites` | Lists the websites in your account, with their names and links. |
 | `get_website` | Looks up one website by name and returns its details and link. |
 | `delete_website` | Permanently takes one website down. Claude calls it only when you clearly ask to delete that site. |
+
+## Examples
+
+- "Make me a one-page website for my coffee shop and publish it."
+- "Show me all my UploadTheFile websites and when they expire."
+- "Change the headline on my site `coffee-shop` and show me a preview before it goes live."
+- "Take down my site `old-landing-page`."
 
 ## Install
 
@@ -28,10 +35,10 @@ The first time you use it, Claude asks you to sign in to UploadTheFile (or creat
 
 ## What is sent, and where
 
-- To `upload.tf` only: the files of the website you ask Claude to publish, the site's name, and the requests to list, look up or delete your sites.
-- Your sites are hosted by UploadTheFile on Cloudflare and are public at their link once published.
+- To `uploadthefile.com` only: the files of the website you ask Claude to publish, the site's name, and the requests to list, look up or delete your sites.
+- Your sites are hosted by UploadTheFile on Cloudflare and are public at their `upload.tf` link once published.
 - The plugin runs no local code, installs nothing, and has no hooks, skills or commands. It only declares the server above.
-- How UploadTheFile handles your data: [Privacy Policy](https://uploadthefile.com/privacy). The rules for what you may publish: [Terms of Service](https://uploadthefile.com/terms) and [Acceptable Use Policy](https://uploadthefile.com/acceptable-use). You must be 18 or older.
+- How UploadTheFile handles your data: [Privacy Policy](https://uploadthefile.com/privacy). The rules for what you may publish: [Terms of Service](https://uploadthefile.com/terms) and [Acceptable Use Policy](https://uploadthefile.com/acceptable-use).
 
 ## Limits
 

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "uploadthefile",
   "displayName": "UploadTheFile",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Publish websites from Claude to your UploadTheFile account, then list, check and take them down. Sign in once with your UploadTheFile account.",
   "author": {
     "name": "Smile Mask Technology",
